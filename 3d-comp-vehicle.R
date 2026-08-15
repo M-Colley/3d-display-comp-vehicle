@@ -26,6 +26,7 @@ colleyRstats::colleyRstats_setup()
 library(stargazer)
 library(reporttools)
 library(xtable)
+library(report)
 # library(equatiomatic)
 # library(DataEditR)
 
