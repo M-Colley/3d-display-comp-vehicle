@@ -32,6 +32,7 @@ library(report)
 
 # Bayes Analysis
 library(BayesFactor)
+library(bayestestR)
 
 
 
